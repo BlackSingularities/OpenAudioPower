@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Nagrywanie, montaż i rozbicie dowolnej piosenki na wokal i instrumenty.</strong><br>
-  <em>Nagrywanie, montaż i rozbicie dowolnej piosenki na wokal i instrumenty.</em>
+  <em>Recording, editing and splitting any song into vocals and instruments.</em>
 </p>
 
 <p align="center">
