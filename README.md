@@ -1,12 +1,25 @@
-# OpenAudioPower
+<!-- header:start -->
+<h1 align="center">OpenAudioPower</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/windows.png" alt="OpenAudioPower – Windows" width="460">
+  <a href="https://redzikowski.com/portfolio/openaudiopower"><img src="docs/readme/icon.png" alt="OpenAudioPower" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/openaudiopower">redzikowski.com/portfolio/openaudiopower</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Nagrywanie, montaż i rozbicie dowolnej piosenki na wokal i instrumenty.</strong><br>
+  <em>Nagrywanie, montaż i rozbicie dowolnej piosenki na wokal i instrumenty.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openaudiopower"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenAudioPower?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="OpenAudioPower – Sześć ścieżek z jednego utworu (Windows)" width="860">
+</p>
+<!-- header:end -->
 
 Studio do nagrywania, edycji, przetwarzania i separacji dźwięku dla Windows (Rust + Tauri 2 + Svelte 5).
 
@@ -41,3 +54,13 @@ npx tauri build    # instalator NSIS
 Wymagany toolchain MSVC (`rust-toolchain.toml`). ONNX Runtime jest linkowany statycznie, a `DirectML.dll` trafia do instalatora.
 
 Autor: [redzikowski.com](https://redzikowski.com)
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/windows.png" alt="OpenAudioPower – Windows" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openaudiopower">redzikowski.com/portfolio/openaudiopower</a></p>
+<!-- posters:end -->
