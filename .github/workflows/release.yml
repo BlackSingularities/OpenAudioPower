@@ -22,6 +22,10 @@ jobs:
       - run: npm ci
       - name: Type-check UI
         run: npm run check
+      - name: Prepare target dirs
+        shell: pwsh
+        # ort-sys kopiuje DLL także do target/release/examples i deps – bez tych katalogów build pada
+        run: New-Item -ItemType Directory -Force target/release/examples, target/release/deps | Out-Null
       - name: Test engine
         run: cargo test --release -p openaudiopower-core
       - name: Stage DirectML runtime
