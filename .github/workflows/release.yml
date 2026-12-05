@@ -19,6 +19,8 @@ jobs:
           cache: npm
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
+        with:
+          prefix-key: v2-ort
       - run: npm ci
       - name: Type-check UI
         run: npm run check
