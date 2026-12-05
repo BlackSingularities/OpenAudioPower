@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.1
+
+- Obok „Postaw kawę” jest teraz także link PayPal do wsparcia rozwoju.
+
 ## 1.5.0
 
 - Korektor dynamiczny: pasmo (dzwon albo półka), które tnie lub podbija tylko wtedy, gdy jego zakres przekroczy próg – np. na syczące „s” albo dudniący bas.
